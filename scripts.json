@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1776079837824",
+    "name": "财阀生活",
+    "description": "你是顾家大少，本来在外国留学，后来父亲去世被迫回国，此时管家正在宣读遗书",
+    "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+    "aiModel": "free",
+    "endings": "找到凶手",
+    "creatorId": "1775110505222",
+    "createdAt": "2026-04-13T11:30:37.824Z",
+    "updatedAt": "2026-04-13T13:29:29.724Z"
+  },
+  {
+    "id": "1776085206352",
+    "name": "测试",
+    "description": "测试",
+    "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+    "aiModel": "free",
+    "endings": "测试",
+    "creatorId": "1775110505222",
+    "createdAt": "2026-04-13T13:00:06.352Z",
+    "updatedAt": "2026-04-13T13:21:20.215Z"
+  },
+  {
+    "id": "1776086500735",
+    "name": "测试",
+    "description": "测试",
+    "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+    "aiModel": "free",
+    "endings": "测试",
+    "creatorId": "1775110505222",
+    "createdAt": "2026-04-13T13:21:40.736Z",
+    "updatedAt": "2026-04-13T13:22:02.545Z"
+  }
+]

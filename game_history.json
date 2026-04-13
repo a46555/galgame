@@ -1,0 +1,49 @@
+{
+  "1775110505222": [
+    {
+      "scriptId": "1775713216035",
+      "scriptName": "123",
+      "scriptDescription": "123",
+      "scriptCover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+      "firstPlayedAt": "2026-04-09T05:40:53.050Z",
+      "lastPlayedAt": "2026-04-09T05:40:53.050Z",
+      "totalMessages": 1
+    },
+    {
+      "scriptId": "1775117390991",
+      "scriptName": "财阀生活",
+      "scriptDescription": "描述",
+      "scriptCover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+      "firstPlayedAt": "2026-04-09T05:43:00.405Z",
+      "lastPlayedAt": "2026-04-09T05:44:18.422Z",
+      "totalMessages": 2
+    },
+    {
+      "scriptId": "1775713368779",
+      "scriptName": "财阀生活",
+      "scriptDescription": "财阀生活",
+      "scriptCover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+      "firstPlayedAt": "2026-04-09T05:48:13.341Z",
+      "lastPlayedAt": "2026-04-09T07:41:53.816Z",
+      "totalMessages": 12
+    },
+    {
+      "scriptId": "1776079837824",
+      "scriptName": "财阀生活",
+      "scriptDescription": "你是顾家大少，本来在外国留学，后来父亲去世被迫回国，此时管家正在宣读遗书",
+      "scriptCover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+      "firstPlayedAt": "2026-04-13T11:32:09.575Z",
+      "lastPlayedAt": "2026-04-13T13:41:43.644Z",
+      "totalMessages": 4
+    },
+    {
+      "scriptId": "1776085206352",
+      "scriptName": "测试",
+      "scriptDescription": "测试",
+      "scriptCover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=script%20killer%20cover&image_size=landscape_16_9",
+      "firstPlayedAt": "2026-04-13T13:01:19.319Z",
+      "lastPlayedAt": "2026-04-13T13:01:19.319Z",
+      "totalMessages": 1
+    }
+  ]
+}
